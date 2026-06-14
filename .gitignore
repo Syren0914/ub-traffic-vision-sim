@@ -43,3 +43,4 @@ sumo/tripinfo*.xml
 sumo/stats_*.xml
 sumo/frames/
 assets/_preview.png
+node_modules
